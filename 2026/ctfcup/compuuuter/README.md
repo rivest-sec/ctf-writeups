@@ -1,14 +1,14 @@
 # compuuuter
 
-**CTFCup 2026 · web · beginner**
-**Флаг:** `ctfcup{9cd591ac67dd2dc2b6f439b2c88617be_54e1814b470028ca}`
-**Описание:** I build a new scratch competitor
+**CTFCup · web · beginner**
+
+> I build a new scratch competitor
 
 ## 1. Осматриваемся
 
 Сервис `baby-compuuuter` написан на питоне, - граф-вычислитель. Пользователь загружает граф узлов, патчит его, запускает `/compute` и читает результаты по каждому узлу
 
-![Интерфейс compuuuter](photo_2026-11-01_11-59-22.jpg)
+![Интерфейс compuuuter](assets/interface.jpg)
 
 В коде есть скрытый опкод `T_FLAG = 1337`, результатом которого является флаг в виде little-endian числа. Обычным пользователям его запрещают функцией `guard()`
 
@@ -50,5 +50,13 @@ def compute(nodes):
 
 Простая гонка: проверка `guard()` и использование опкода разнесены во времени, а `PATCH` в обход проверки меняет тип узла прямо во время вычисления
 
+<details>
+<summary>Флаг</summary>
 
-Больше разборов и заметок — в Telegram: [rivest | CTF & ИБ](https://t.me/rivest_sec)
+`ctfcup{9cd591ac67dd2dc2b6f439b2c88617be_54e1814b470028ca}`
+
+</details>
+
+Больше разборов и заметок в Telegram — [rivest | CTF & ИБ](https://t.me/rivest_sec).
+
+[Все райтапы](../../../README.md) · [Читать в Telegraph](https://telegra.ph/Compuuuter-writeup-11-01)
